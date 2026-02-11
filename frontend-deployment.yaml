@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: jyothigandla/frontend-app:latest
+        image: nagajyothi30/frontend-app:latest
         ports:
         - containerPort: 80
